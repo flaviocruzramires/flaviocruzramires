@@ -1,16 +1,23 @@
-## Hi there 👋
+# Olá, sou o Flavio 👋
 
-<!--
-**flaviocruzramires/flaviocruzramires** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor de sistemas com **23+ anos de experiência** em aplicações empresariais críticas (ERP, Fiscal/Contábil, Folha de Pagamento, Gestão Pública). Especialista em **Delphi** (desde a versão 7, atualmente Alexandria), com experiência sólida em banco de dados e expansão para **Flutter** e desenvolvimento mobile multiplataforma.
 
-Here are some ideas to get you started:
+🔍 Buscando oportunidades remotas como **Desenvolvedor Delphi Sênior** ou **Desenvolvedor Flutter**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Stack principal
+
+**Delphi:** Alexandria · DevExpress · FastReport · FireDAC · UniGui · FireMonkey (mobile)
+**Mobile:** Flutter · Dart · GetX · Firebase
+**Banco de dados:** SQL Server · Oracle (procedures, functions, views) · PostgreSQL · migração de bases legadas (BTrieve → PostgreSQL)
+**Outros:** C# · VueJS · CI/CD (Jenkins, AWS) · eSocial
+
+## 📌 Projetos em destaque
+
+- **[quitandaapp](https://github.com/flaviocruzramires/quitandaapp)** — App Flutter de e-commerce/marketplace (Dart, GetX)
+- **[bytebank](https://github.com/flaviocruzramires/bytebank)** — App Flutter de gestão financeira pessoal
+- **[deliveryRamApp](https://github.com/flaviocruzramires/deliveryRamApp)** — App Flutter de delivery
+
+## 📫 Contato
+
+- LinkedIn: [flavio-da-cruz-ramires](https://www.linkedin.com/in/flavio-da-cruz-ramires-781408196/)
+- E-mail: flaviocruzramires@gmail.com
