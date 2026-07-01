@@ -12,7 +12,7 @@ Desenvolvedor de sistemas com **23+ anos de experiência** em aplicações empre
 **Outros:** C# · VueJS · CI/CD (Jenkins, AWS) · eSocial
 
 ## 📌 Projetos em destaque
-
+- **[Na Rota da Serra](https://www.narotadaserra.com.br)** — App de anúncios em Flutter/Dart ( front e backend )
 - **[quitandaapp](https://github.com/flaviocruzramires/quitandaapp)** — App Flutter de e-commerce/marketplace (Dart, GetX)
 - **[bytebank](https://github.com/flaviocruzramires/bytebank)** — App Flutter de gestão financeira pessoal
 - **[deliveryRamApp](https://github.com/flaviocruzramires/deliveryRamApp)** — App Flutter de delivery
